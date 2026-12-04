@@ -1,0 +1,164 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "keyboard-ui",
+    "version": "0.7.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "keyboard-ui-0.7.0.aar",
+          "url": "keyboard-ui-0.7.0.aar",
+          "size": 1331233,
+          "sha512": "f5d8dfb7d50a675394447f31db218d0aa0e3f03dc6df7f1fdc856bf747781b6ba7bba951c13c55c9b562feb5a3235a95fbc42250856209d2d36bac61e87059bd",
+          "sha256": "6cf3baacf3c615c6363636dec8a7328b85c94129c78423886301ffb34ad55827",
+          "sha1": "015325496f54c5613446ab39fe9cd87f3dd14b94",
+          "md5": "166c038bdc15ca54cf8dd11aa2f10d72"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2024.11.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-graphics"
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-tooling-preview"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "keyboard-ui-0.7.0.aar",
+          "url": "keyboard-ui-0.7.0.aar",
+          "size": 1331233,
+          "sha512": "f5d8dfb7d50a675394447f31db218d0aa0e3f03dc6df7f1fdc856bf747781b6ba7bba951c13c55c9b562feb5a3235a95fbc42250856209d2d36bac61e87059bd",
+          "sha256": "6cf3baacf3c615c6363636dec8a7328b85c94129c78423886301ffb34ad55827",
+          "sha1": "015325496f54c5613446ab39fe9cd87f3dd14b94",
+          "md5": "166c038bdc15ca54cf8dd11aa2f10d72"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "keyboard-ui-0.7.0-sources.jar",
+          "url": "keyboard-ui-0.7.0-sources.jar",
+          "size": 188143,
+          "sha512": "d1cd9f683ed4f0a5b888e1f153f3729d86901976ffa70e628c5dda56e22f5256150a728d4ab59f3d8a066dfedac949f90cb699ce252286796537ee40276e1cb9",
+          "sha256": "742cf4a79c137a4400e158f6f71870786b16dd66912bccca7cf3641e3c807fc9",
+          "sha1": "0c72b2e66e3311d8b57f2bad70ecba5864919fa2",
+          "md5": "42e18ebcd0fb394a417fc74eafc908ce"
+        }
+      ]
+    }
+  ]
+}

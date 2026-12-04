@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "engine-voice-online",
+    "version": "0.5.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.5.1"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "model-download",
+          "version": {
+            "requires": "0.5.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-voice-online-0.5.1.jar",
+          "url": "engine-voice-online-0.5.1.jar",
+          "size": 114488,
+          "sha512": "43d6960e62c5be45c3be01c6d3af806204da407cbfd1d5598ab6e4af6d20aaf27af3d152e777955a9d402cdb7d8a9e26f41d2fde7d31542733f20d5a43c32f93",
+          "sha256": "7493f3c9c445970863e9c29823444a188d2c72347bc9847f4b074e1d436cb294",
+          "sha1": "2bac47658bcc98a5a46b32fa62d1dfe1e7e811f2",
+          "md5": "80709afa56a0138722b7d76de0b03d23"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.5.1"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "model-download",
+          "version": {
+            "requires": "0.5.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-voice-online-0.5.1.jar",
+          "url": "engine-voice-online-0.5.1.jar",
+          "size": 114488,
+          "sha512": "43d6960e62c5be45c3be01c6d3af806204da407cbfd1d5598ab6e4af6d20aaf27af3d152e777955a9d402cdb7d8a9e26f41d2fde7d31542733f20d5a43c32f93",
+          "sha256": "7493f3c9c445970863e9c29823444a188d2c72347bc9847f4b074e1d436cb294",
+          "sha1": "2bac47658bcc98a5a46b32fa62d1dfe1e7e811f2",
+          "md5": "80709afa56a0138722b7d76de0b03d23"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "engine-voice-online-0.5.1-sources.jar",
+          "url": "engine-voice-online-0.5.1-sources.jar",
+          "size": 20745,
+          "sha512": "1918354a89762e9efd3468088291f9468806962ddd69607fff1c0a37f7bcb02c979f0d7f85f3d381ff6a4c4b28497cf3b7e0dede9bffb34577de99775bfd507d",
+          "sha256": "1cae96b3c4ea42d5d3c4c29621021d516ae1c3b86aa8474b33de499fc840d22b",
+          "sha1": "1c0a65bd4f76187137d31aa7cd755cf51f16610e",
+          "md5": "56953a6ebde4a7fe679b2354a9abe5a4"
+        }
+      ]
+    }
+  ]
+}

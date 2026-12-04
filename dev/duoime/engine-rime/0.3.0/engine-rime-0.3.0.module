@@ -1,0 +1,117 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "engine-rime",
+    "version": "0.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-rime-0.3.0.aar",
+          "url": "engine-rime-0.3.0.aar",
+          "size": 2154259,
+          "sha512": "0b89916a691bea9a0bdcf06c927dfc4d4c3aece19a0ff28e35e5df7606ac1035c11c4a611543aa013ac115fb44a825c3b6270528fe44ba3472f5deae4e7aecd2",
+          "sha256": "83346f5fd85cfb91a1d8f294406ac83f90b8fc2dfff3ba20a48c32bec8c47a71",
+          "sha1": "36bf8e4ac63f1c12bb2c4a5b66b2b518e63f919e",
+          "md5": "49264583f5ab0537adf3d7fb73360fd3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-rime-0.3.0.aar",
+          "url": "engine-rime-0.3.0.aar",
+          "size": 2154259,
+          "sha512": "0b89916a691bea9a0bdcf06c927dfc4d4c3aece19a0ff28e35e5df7606ac1035c11c4a611543aa013ac115fb44a825c3b6270528fe44ba3472f5deae4e7aecd2",
+          "sha256": "83346f5fd85cfb91a1d8f294406ac83f90b8fc2dfff3ba20a48c32bec8c47a71",
+          "sha1": "36bf8e4ac63f1c12bb2c4a5b66b2b518e63f919e",
+          "md5": "49264583f5ab0537adf3d7fb73360fd3"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "engine-rime-0.3.0-sources.jar",
+          "url": "engine-rime-0.3.0-sources.jar",
+          "size": 38820,
+          "sha512": "13903b074701175b5fc4488fdb10158794368fcf08935592ced0b542415b1f3c2ffb02624ce748d840a1d62a63c2ba4f04c25d9288987f636525f0fd86126af1",
+          "sha256": "7bdd7bec636dd0cfae49efdb1f8811459838abadee195b2c70bd1cc37bcec1f6",
+          "sha1": "aa84615975b8e9afa4632cbdf0195b82c0c0f227",
+          "md5": "51aece0c3054972d69b3692749362cbe"
+        }
+      ]
+    }
+  ]
+}

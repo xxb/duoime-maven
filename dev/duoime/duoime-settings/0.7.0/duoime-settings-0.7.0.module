@@ -1,0 +1,209 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "duoime-settings",
+    "version": "0.7.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "duoime-runtime",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-settings-0.7.0.aar",
+          "url": "duoime-settings-0.7.0.aar",
+          "size": 454549,
+          "sha512": "4247aab16588d43567684b0673ef5876be3e34b51ffad3c9ddc0442877a3576b75e72669f45a16902a79e37e243a8a05ac26967bd41fd6f6ff17085e9f349c93",
+          "sha256": "177c9c3c9705cdd5b55e660e6da94e0622a2bc1774decee485e3e48a2f6dfc40",
+          "sha1": "0b91857526ced6e0f841c757644a1d1e7fdd5102",
+          "md5": "b0853aa429ef379e91ad9d7752dfefff"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "duoime-embed",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-rime",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-handwriting",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-voice-offline",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "androidx.activity",
+          "module": "activity-compose",
+          "version": {
+            "requires": "1.9.3"
+          }
+        },
+        {
+          "group": "androidx.lifecycle",
+          "module": "lifecycle-runtime-compose",
+          "version": {
+            "requires": "2.8.7"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2024.11.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "duoime-runtime",
+          "version": {
+            "requires": "0.7.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-settings-0.7.0.aar",
+          "url": "duoime-settings-0.7.0.aar",
+          "size": 454549,
+          "sha512": "4247aab16588d43567684b0673ef5876be3e34b51ffad3c9ddc0442877a3576b75e72669f45a16902a79e37e243a8a05ac26967bd41fd6f6ff17085e9f349c93",
+          "sha256": "177c9c3c9705cdd5b55e660e6da94e0622a2bc1774decee485e3e48a2f6dfc40",
+          "sha1": "0b91857526ced6e0f841c757644a1d1e7fdd5102",
+          "md5": "b0853aa429ef379e91ad9d7752dfefff"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "duoime-settings-0.7.0-sources.jar",
+          "url": "duoime-settings-0.7.0-sources.jar",
+          "size": 29785,
+          "sha512": "456fd6027adb88c9c8daaa385b94dd64f9f55da29951b57593c14694ed9d33aa76ecca4213a3e99313b9c63ea9ecd7a95a10fbc59b6b3bbee87473d49a283c02",
+          "sha256": "1c230ca5b51f4d34aac04efa6ad89f20b2bf81c3390d9ac311028a100df4a7a6",
+          "sha1": "e1c90b5d2f612c7a2f2b4ec0bfc71f82070e5d4f",
+          "md5": "23fe8ee0dfab5ee45f5f51aa9719cbde"
+        }
+      ]
+    }
+  ]
+}
