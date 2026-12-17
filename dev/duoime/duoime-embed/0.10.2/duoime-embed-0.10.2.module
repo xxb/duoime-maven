@@ -1,0 +1,170 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "duoime-embed",
+    "version": "0.10.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.10.2"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-embed-0.10.2.aar",
+          "url": "duoime-embed-0.10.2.aar",
+          "size": 641269,
+          "sha512": "3a4a6b50d7fac0f982e045690ed4e5e38bd1f574548a7888f9692997f260bfa35db44499930ba1c04253fcb8c5c58bc7a1dd8d8ff95b77c268384c782f7d50cf",
+          "sha256": "051939cce2d6fd07390549832b7c13e84aee11f50356ad05b756c1036c78e536",
+          "sha1": "1b78494c0fa27aa627af5d02b0c7c61b376c1737",
+          "md5": "2ff609c01c969d64514393cfa0c8718b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "engine-lite",
+          "version": {
+            "requires": "0.10.2"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2024.11.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.10.2"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-embed-0.10.2.aar",
+          "url": "duoime-embed-0.10.2.aar",
+          "size": 641269,
+          "sha512": "3a4a6b50d7fac0f982e045690ed4e5e38bd1f574548a7888f9692997f260bfa35db44499930ba1c04253fcb8c5c58bc7a1dd8d8ff95b77c268384c782f7d50cf",
+          "sha256": "051939cce2d6fd07390549832b7c13e84aee11f50356ad05b756c1036c78e536",
+          "sha1": "1b78494c0fa27aa627af5d02b0c7c61b376c1737",
+          "md5": "2ff609c01c969d64514393cfa0c8718b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "duoime-embed-0.10.2-sources.jar",
+          "url": "duoime-embed-0.10.2-sources.jar",
+          "size": 73995,
+          "sha512": "5bd042c59841c8aae8fda230a342d6b4ce75fe8dea5f0f34f5b3a0db91306d9a793bdf5a82f3adaf04bc4ff6d5ab179b77ca5e2c0f05967c9b2b4e164e590041",
+          "sha256": "8e1d3581f4ddbd348704fde454461142403e3b552431f7969f018d5b751e1e09",
+          "sha1": "87ab1fb96e8c1ec9cafcb2d0620496cfecad0ef8",
+          "md5": "18168e259cce6755056bce137c03ef76"
+        }
+      ]
+    }
+  ]
+}

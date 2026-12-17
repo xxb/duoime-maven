@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "engine-voice-offline",
+    "version": "0.12.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-voice-offline-0.12.0.aar",
+          "url": "engine-voice-offline-0.12.0.aar",
+          "size": 154203,
+          "sha512": "f5ad2d7db60c94c1684a9cd491ed9b83d52363768f5863aa44d0c3f58e3a7ef894235d0f05fb5755d1085da1aec441167334b24a53f1d6b00132f81e92200c3e",
+          "sha256": "a1b74d357e51833fc62611d0759d426eb728e565a6866ab4ab44b457387eadf4",
+          "sha1": "f176bb048bc7eeae114085c4ff33b4723179adc0",
+          "md5": "b85c629db249617837a6e30929a2cf48"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.microsoft.onnxruntime",
+          "module": "onnxruntime-android",
+          "version": {
+            "requires": "1.23.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-voice-offline-0.12.0.aar",
+          "url": "engine-voice-offline-0.12.0.aar",
+          "size": 154203,
+          "sha512": "f5ad2d7db60c94c1684a9cd491ed9b83d52363768f5863aa44d0c3f58e3a7ef894235d0f05fb5755d1085da1aec441167334b24a53f1d6b00132f81e92200c3e",
+          "sha256": "a1b74d357e51833fc62611d0759d426eb728e565a6866ab4ab44b457387eadf4",
+          "sha1": "f176bb048bc7eeae114085c4ff33b4723179adc0",
+          "md5": "b85c629db249617837a6e30929a2cf48"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "engine-voice-offline-0.12.0-sources.jar",
+          "url": "engine-voice-offline-0.12.0-sources.jar",
+          "size": 35609,
+          "sha512": "d66dd5049aa14fcc23b828c638239bff8dec26e75cbd11e72677bc71ca068ecfbad484f243e9b43d203772eb2ae9973686db604239d81c6a4d506c7bac341cd3",
+          "sha256": "47a4bfbc7e34a20447c4b9b81720122bb8d286399c2d11044b950ce506368e18",
+          "sha1": "f4f6b02359bce14f114235c9a2d2cce7bed033b3",
+          "md5": "34082606af051cd098b243f327ef26ef"
+        }
+      ]
+    }
+  ]
+}
