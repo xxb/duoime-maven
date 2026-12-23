@@ -1,0 +1,123 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "engine-lite",
+    "version": "0.19.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.19.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-lite-0.19.0.jar",
+          "url": "engine-lite-0.19.0.jar",
+          "size": 903252,
+          "sha512": "5a7dbf6e9a7fb01d6c2fa822070c1eb47ca1e7a6aae882945aaef200127b656da2a5b6b5cbb9763192c408451d8bc907b4276b3d00c9030f228ebbe368e8ff56",
+          "sha256": "b7c6754b653bb45b4b1bc368b783330df8cc9e77b85e94c9198a65cf74419e70",
+          "sha1": "ef1bf60556ddf56beeb25331355bcbae8fce9ea3",
+          "md5": "4d67d5f4b8d2f0d4b70bd4bebc8cc4d7"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.19.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-lite-0.19.0.jar",
+          "url": "engine-lite-0.19.0.jar",
+          "size": 903252,
+          "sha512": "5a7dbf6e9a7fb01d6c2fa822070c1eb47ca1e7a6aae882945aaef200127b656da2a5b6b5cbb9763192c408451d8bc907b4276b3d00c9030f228ebbe368e8ff56",
+          "sha256": "b7c6754b653bb45b4b1bc368b783330df8cc9e77b85e94c9198a65cf74419e70",
+          "sha1": "ef1bf60556ddf56beeb25331355bcbae8fce9ea3",
+          "md5": "4d67d5f4b8d2f0d4b70bd4bebc8cc4d7"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "engine-lite-0.19.0-sources.jar",
+          "url": "engine-lite-0.19.0-sources.jar",
+          "size": 674496,
+          "sha512": "8280e4790017cd5fd1a029ec94a5ee45f2f815375e590d969f6704fd03704761996c4fa55bfb22ac631c31b8bf05e0b98251aeb34d6e389099e146ab81c33d5b",
+          "sha256": "7762ccd9ba4cae13a530df8461a46cf255aad5cf701b0eddf341afa90d4aa474",
+          "sha1": "92473be2704c505ad1bea3517585a09f0c520cfb",
+          "md5": "9f22deaee19a614855db13a9553225ec"
+        }
+      ]
+    }
+  ]
+}

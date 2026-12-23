@@ -1,0 +1,215 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "duoime-runtime",
+    "version": "0.26.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "duoime-embed",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-rime",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-handwriting",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-voice-offline",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-runtime-0.26.0.aar",
+          "url": "duoime-runtime-0.26.0.aar",
+          "size": 912466,
+          "sha512": "a683e30b409a723ef71de8ce32642c02a1349efc237a490446eb1864213e15549ec8f0a1b5a7eaaa80fd9545bdbc403437d89509a96a90d39dae1e8d1f4dee88",
+          "sha256": "b095287a31e8206a6b06c30f9efff79a6aef63c7ddb2b625f477166ebe7a9f3a",
+          "sha1": "1fbb3d279048c90c458adca99e4f29be4f063404",
+          "md5": "d60f1875057afdab113cd06aebccd30a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "engine-lite",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.15.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "duoime-embed",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-rime",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-handwriting",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-voice-offline",
+          "version": {
+            "requires": "0.26.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-runtime-0.26.0.aar",
+          "url": "duoime-runtime-0.26.0.aar",
+          "size": 912466,
+          "sha512": "a683e30b409a723ef71de8ce32642c02a1349efc237a490446eb1864213e15549ec8f0a1b5a7eaaa80fd9545bdbc403437d89509a96a90d39dae1e8d1f4dee88",
+          "sha256": "b095287a31e8206a6b06c30f9efff79a6aef63c7ddb2b625f477166ebe7a9f3a",
+          "sha1": "1fbb3d279048c90c458adca99e4f29be4f063404",
+          "md5": "d60f1875057afdab113cd06aebccd30a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "duoime-runtime-0.26.0-sources.jar",
+          "url": "duoime-runtime-0.26.0-sources.jar",
+          "size": 122064,
+          "sha512": "05f5c44d24a3ce7f44d222901816138e7d4703d45541e4fb82d9bd07e757525f6859268c41197af66f6e00d721d9cd070529fa7cedcf440e29694d650717b1be",
+          "sha256": "597d64f59e131b1a09901dcb92ba458d421dbf67fd85a3ebab35d8b779acdc79",
+          "sha1": "15a322c32c9be6aa3bcefe1a1f21326a943341dd",
+          "md5": "5f41caf7fc7a7da0ba9b2cd0fca5050c"
+        }
+      ]
+    }
+  ]
+}

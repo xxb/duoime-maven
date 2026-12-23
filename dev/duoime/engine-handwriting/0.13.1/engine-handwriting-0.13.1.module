@@ -1,0 +1,124 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "engine-handwriting",
+    "version": "0.13.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.13.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-handwriting-0.13.1.aar",
+          "url": "engine-handwriting-0.13.1.aar",
+          "size": 108924,
+          "sha512": "b038c0c89ec28c7a7270614abcde3ba923176d141fa39f2fc510759d751bbfed83c4b079cce741f635053b0a2a98339072133be3c524defa35f012d123f0a91c",
+          "sha256": "1f8ae77b02e39c04b2122f7d50ad7041804283b966f76a4708e759e7ba456aa8",
+          "sha1": "68eebebe11006385d38a7976267f1ffa9ebce545",
+          "md5": "c9440211eb3cdc15d4e5973a72eaca19"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.microsoft.onnxruntime",
+          "module": "onnxruntime-android",
+          "version": {
+            "requires": "1.23.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.13.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-handwriting-0.13.1.aar",
+          "url": "engine-handwriting-0.13.1.aar",
+          "size": 108924,
+          "sha512": "b038c0c89ec28c7a7270614abcde3ba923176d141fa39f2fc510759d751bbfed83c4b079cce741f635053b0a2a98339072133be3c524defa35f012d123f0a91c",
+          "sha256": "1f8ae77b02e39c04b2122f7d50ad7041804283b966f76a4708e759e7ba456aa8",
+          "sha1": "68eebebe11006385d38a7976267f1ffa9ebce545",
+          "md5": "c9440211eb3cdc15d4e5973a72eaca19"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "engine-handwriting-0.13.1-sources.jar",
+          "url": "engine-handwriting-0.13.1-sources.jar",
+          "size": 26284,
+          "sha512": "a596e6a17e35d4ba4d737836179220f2283b40c4a9d533f91946167a19f11b4455fd4216869320fc2fd1e768890a7c9c13c3b49c383b4c00b56ffac7011218aa",
+          "sha256": "2dee8b6eaa4fc25ef3a3327e0dd5e3340ea3493318afa33d3047622a2717189a",
+          "sha1": "1403e3bc7c7fa9bfd9e608f7609cd260554e4d50",
+          "md5": "5b67d6e917f17822d5669511428f9d7e"
+        }
+      ]
+    }
+  ]
+}
