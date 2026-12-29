@@ -1,0 +1,241 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../keyboard-ui/0.27.0/keyboard-ui-0.27.0.module",
+    "group": "dev.duoime",
+    "module": "keyboard-ui",
+    "version": "0.27.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "keyboard-ui.klib",
+          "url": "keyboard-ui-iosarm64-0.27.0.klib",
+          "size": 1613022,
+          "sha512": "fa2ffaee19c2a61d2354fc7465f10f22abc4c4a88cfdb27ce75d8e473c77e70d45ed9a625b21a79fbca018f7352b4e1a98dccdbfc2dbb8c0d80f3c7fcb7fe2bc",
+          "sha256": "b3152a9bc28285e67d52f53ea34210b202c1e6f1d49c7c605a818b745bfe8a90",
+          "sha1": "1327868be688fa16b21b0f68f2ed01a678127bb9",
+          "md5": "8f4972791236492792a7acbc08559899"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "keyboard-ui-iosarm64-0.27.0-sources.jar",
+          "url": "keyboard-ui-iosarm64-0.27.0-sources.jar",
+          "size": 219392,
+          "sha512": "ea8797ce5eac19e3b9ed1f2e6351e35d174b798cd8c9a83dd08481785782a32753600130da84fad7835b18e6b9935f0ff949b6edcd044a4bf7ba1e3ccf6855cd",
+          "sha256": "83213f1b66671a39741ce7246dffcf22912a10bc278a2f1338c6b05be27a8533",
+          "sha1": "376806d6155252715e837ce50036db5e55c4e1a2",
+          "md5": "05a545886d274100aae17ff46fe18482"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "keyboard-ui-0.27.0.kotlin_resources.zip",
+          "url": "keyboard-ui-iosarm64-0.27.0-kotlin_resources.kotlin_resources.zip",
+          "size": 332,
+          "sha512": "d15db3102fba27819ca1694e57e45a2c5c945673b7352daf53b8b204de5ff0aeb8658cef35b0933be42d407dc107847953963c7964fe45b889bc8a25fe16074d",
+          "sha256": "a038a1e7d82748677531edc50a04d034ca6966c6893b9357eca1286925ffb1e6",
+          "sha1": "1c26e2179b058b7dba09672a50ca90d684a053df",
+          "md5": "a260391638e0ba3d6d1513e09a53b97c"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "keyboard-ui-iosarm64-0.27.0-metadata.jar",
+          "url": "keyboard-ui-iosarm64-0.27.0-metadata.jar",
+          "size": 7274,
+          "sha512": "25e0e881478945ea14da144e2fc6a6e5236ad8c9d1428f80600792e2f3f9b4dfd900a6d8bc9d3d8df7eb1ccffb1979f7a8b7cd5250155906114004413153b7db",
+          "sha256": "d0ca738da5d3d9cbcded6250bf40c791a5085b79b1d3a1373a988e5bce5d6672",
+          "sha1": "003c0482b719dc543e6baa0e8c3150b6908186d2",
+          "md5": "fe6aed3ed1a31982c13d6b536b6e9386"
+        }
+      ]
+    }
+  ]
+}

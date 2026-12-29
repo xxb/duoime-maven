@@ -1,0 +1,184 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../engine-handwriting/0.28.0/engine-handwriting-0.28.0.module",
+    "group": "dev.duoime",
+    "module": "engine-handwriting",
+    "version": "0.28.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.28.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-handwriting-release.aar",
+          "url": "engine-handwriting-android-0.28.0.aar",
+          "size": 119848,
+          "sha512": "ceb80c03d1fef2426af939c5f62a25b3900cb03c4a68999a5446d81a3016fa47988822246b79ad64100f95e23fb2801a419bac16a9d6fa401bb01a320a7dcb14",
+          "sha256": "3b414c6e133192cc32268b25640b30ecb1ef56256e626bfe1fa07c181de5eb48",
+          "sha1": "139ca286e73d5e4fd9ac32f1ce7f321cac23cc15",
+          "md5": "bc21522c1786d0f51199c90d23d46bcd"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.microsoft.onnxruntime",
+          "module": "onnxruntime-android",
+          "version": {
+            "requires": "1.23.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.28.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-handwriting-release.aar",
+          "url": "engine-handwriting-android-0.28.0.aar",
+          "size": 119848,
+          "sha512": "ceb80c03d1fef2426af939c5f62a25b3900cb03c4a68999a5446d81a3016fa47988822246b79ad64100f95e23fb2801a419bac16a9d6fa401bb01a320a7dcb14",
+          "sha256": "3b414c6e133192cc32268b25640b30ecb1ef56256e626bfe1fa07c181de5eb48",
+          "sha1": "139ca286e73d5e4fd9ac32f1ce7f321cac23cc15",
+          "md5": "bc21522c1786d0f51199c90d23d46bcd"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "engine-handwriting-android-0.28.0-sources.jar",
+          "url": "engine-handwriting-android-0.28.0-sources.jar",
+          "size": 30651,
+          "sha512": "80fcc32589cccb9c444b7910c252775d53f8982b4f762b69f037a0a16a225dc985b45329fe0db886983690357c85089e97463daac519243bd097a679dcc9a8a7",
+          "sha256": "7288a80fcaa270766ee5f1351b3da84a3be4e934f0c501f2555bbba6eac98f79",
+          "sha1": "8e2d7591c45a9be98c710d727dbe7ec8c9377326",
+          "md5": "298f739971e2a71ae42aad95122ed7c2"
+        }
+      ]
+    }
+  ]
+}

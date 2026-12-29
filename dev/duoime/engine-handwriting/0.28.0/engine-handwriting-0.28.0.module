@@ -1,0 +1,235 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "engine-handwriting",
+    "version": "0.28.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.28.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-handwriting-metadata-0.28.0.jar",
+          "url": "engine-handwriting-0.28.0.jar",
+          "size": 7891,
+          "sha512": "32d55d2401a7a0fc72acc3a390d33331224f2b918932d467f1c6a86c1ca99c3849dd330f6f972370167577723b7d4e487eb771d4b4dd6a79c1e6104ad446a2c7",
+          "sha256": "ccba5a0a0b01c2c98b899273f6e7d73a0388d3e9aff98e210ad90243df71536b",
+          "sha1": "08d8996fe94f46750f2c839b6790d419ce39142f",
+          "md5": "761da6025d5bcdef53c897e4f9b52dfa"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "engine-handwriting-kotlin-0.28.0-sources.jar",
+          "url": "engine-handwriting-0.28.0-sources.jar",
+          "size": 19462,
+          "sha512": "78be9f42ab5ab9599b46f89c25ee57d04ee0933130874c11d45751c7c71edfc9c669190578e327a01ea6bc1a1d62df193b4e124d0f556da898bf58770dde6824",
+          "sha256": "2fa6292acaed7380892dfadf84396a813f46752a5a088edcc6f27f3a2b7b8e8c",
+          "sha1": "01c65bb5edcc8d9b31a59cfa0bcaf59b6f340bc8",
+          "md5": "700b311d4d482ed053c87ac210833f6c"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-android/0.28.0/engine-handwriting-android-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-android",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-android/0.28.0/engine-handwriting-android-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-android",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-android/0.28.0/engine-handwriting-android-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-android",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-iosarm64/0.28.0/engine-handwriting-iosarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-iosarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-iosarm64/0.28.0/engine-handwriting-iosarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-iosarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-iosarm64/0.28.0/engine-handwriting-iosarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-iosarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-iossimulatorarm64/0.28.0/engine-handwriting-iossimulatorarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-iossimulatorarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-iossimulatorarm64/0.28.0/engine-handwriting-iossimulatorarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-iossimulatorarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-handwriting-iossimulatorarm64/0.28.0/engine-handwriting-iossimulatorarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "engine-handwriting-iossimulatorarm64",
+        "version": "0.28.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "engine-lite",
+    "version": "0.27.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-lite-metadata-0.27.0.jar",
+          "url": "engine-lite-0.27.0.jar",
+          "size": 28596,
+          "sha512": "1f5898b8dc15396c40e864562928ef948f9aed3383f6c5f80790949e2ef87e5861f2351ff03454e4c7f0a54d3e228cc058d191e6f43921f6b39a2649dc26654a",
+          "sha256": "110a41afeb9a71af40294179d6ef6a50d78affef4fe105f3953f00102ea04995",
+          "sha1": "a6a3a74cdbf592b2aef260ed0305e6ab1c957ff2",
+          "md5": "94f535f2c8fe18e1ae702e92531985d3"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "engine-lite-kotlin-0.27.0-sources.jar",
+          "url": "engine-lite-0.27.0-sources.jar",
+          "size": 711657,
+          "sha512": "9ce18749ecc32831b25b4b71b5ac63cd6ea1f4bb456569a041d88a015e53764aa7eedfd833324d1d261e1c6ae2cc4f21adfce02915541f66701970a97919f25c",
+          "sha256": "97b40549910e02565dda7d5a56096c39b1adc1ddc6d9d34f443d5f3c5054e81f",
+          "sha1": "0296b07d27cbdc073b9c22dbaf76097760385a59",
+          "md5": "1e5763b2fcae0f1a07fc6ad530e9f986"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-lite-iosarm64/0.27.0/engine-lite-iosarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-iosarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-lite-iosarm64/0.27.0/engine-lite-iosarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-iosarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-lite-iosarm64/0.27.0/engine-lite-iosarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-iosarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-lite-iossimulatorarm64/0.27.0/engine-lite-iossimulatorarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-iossimulatorarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-lite-iossimulatorarm64/0.27.0/engine-lite-iossimulatorarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-iossimulatorarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../engine-lite-iossimulatorarm64/0.27.0/engine-lite-iossimulatorarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-iossimulatorarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../engine-lite-jvm/0.27.0/engine-lite-jvm-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-jvm",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../engine-lite-jvm/0.27.0/engine-lite-jvm-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-jvm",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../engine-lite-jvm/0.27.0/engine-lite-jvm-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "engine-lite-jvm",
+        "version": "0.27.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "keyboard-ui",
+    "version": "0.28.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.28.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "keyboard-ui-metadata-0.28.0.jar",
+          "url": "keyboard-ui-0.28.0.jar",
+          "size": 102238,
+          "sha512": "7d4234ac58ae610e2b1deeb54747b7851a0c917ef21d84f93929855eda08c2de7b8c774e79a8930569e91ab89819037e1d7c44cf9ff42c2a75ebabfcbc95a0b8",
+          "sha256": "fd9ca6da9e89b0a65d12d5f7cd348a8b4adf0f5ba2e222251bd8f150b36cceb6",
+          "sha1": "d9785be03ee2f1bdccaaa8576739c06c8c116c1c",
+          "md5": "e2c7d8184c99e0d8e117e39271c400f7"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "keyboard-ui-kotlin-0.28.0-sources.jar",
+          "url": "keyboard-ui-0.28.0-sources.jar",
+          "size": 221937,
+          "sha512": "22f43d2e7a319c2f4d2a7628120c08ddcf935e2229181d3e975834ed889532cb5258c27102a735707d51626fcc3f3367482b0726fcb8fda1b201504d55ad8041",
+          "sha256": "254ace2fe4764c5f43a417514a8e10beb414fb3c466cbf058468fd717e1895c7",
+          "sha1": "e25fd4ace111ff4d752060388cb51794f4474dcf",
+          "md5": "8364b1fd899b8da509d38a0de53d8f83"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-android/0.28.0/keyboard-ui-android-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-android",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-android/0.28.0/keyboard-ui-android-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-android",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-android/0.28.0/keyboard-ui-android-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-android",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-iosarm64/0.28.0/keyboard-ui-iosarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-iosarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-iosarm64/0.28.0/keyboard-ui-iosarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-iosarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-iosarm64/0.28.0/keyboard-ui-iosarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-iosarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-iosarm64/0.28.0/keyboard-ui-iosarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-iosarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-iossimulatorarm64/0.28.0/keyboard-ui-iossimulatorarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-iossimulatorarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-iossimulatorarm64/0.28.0/keyboard-ui-iossimulatorarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-iossimulatorarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-iossimulatorarm64/0.28.0/keyboard-ui-iossimulatorarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-iossimulatorarm64",
+        "version": "0.28.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../keyboard-ui-iossimulatorarm64/0.28.0/keyboard-ui-iossimulatorarm64-0.28.0.module",
+        "group": "dev.duoime",
+        "module": "keyboard-ui-iossimulatorarm64",
+        "version": "0.28.0"
+      }
+    }
+  ]
+}

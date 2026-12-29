@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../engine-handwriting/0.28.0/engine-handwriting-0.28.0.module",
+    "group": "dev.duoime",
+    "module": "engine-handwriting",
+    "version": "0.28.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.28.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-handwriting.klib",
+          "url": "engine-handwriting-iossimulatorarm64-0.28.0.klib",
+          "size": 95087,
+          "sha512": "35280e32c81e5db0224eb6eeceb67a3c9b1d435c17642b69940b8bce5a8d11a8003ed2b9d176992a6f9957b4bba2fd7a09f28030f652b7aa2e0d3c21068b417e",
+          "sha256": "9fcd7946d3e378445f386ff94de597591c5ed461886de70e888e2e2a3625b808",
+          "sha1": "e44077db0af8498bd78e4202862c89392afc8e36",
+          "md5": "b482cce4647a644a1e25db4b2f7b9cdb"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "engine-handwriting-iossimulatorarm64-0.28.0-sources.jar",
+          "url": "engine-handwriting-iossimulatorarm64-0.28.0-sources.jar",
+          "size": 19462,
+          "sha512": "b92f21e373329ac4dbe464c150e63597fb5e7e737ee8a8bc31d497c6e8eaa3ba90bdbdea7d9fa15149cd2ff46ede8336d28f789755341c56e72d1b9a66b5531d",
+          "sha256": "a6e7716ef143bef8f89666a43a15f5426a0c672117d7a301ea0882a7e4323570",
+          "sha1": "6ef60e8967aef4b6bd68e5f58e19af912da2c2d1",
+          "md5": "ae865661cb4c6cb9ada1f4f315f711ae"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.28.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-handwriting-iossimulatorarm64-0.28.0-metadata.jar",
+          "url": "engine-handwriting-iossimulatorarm64-0.28.0-metadata.jar",
+          "size": 5896,
+          "sha512": "8972fa6819263dcb1df4ddeffae55d7a3ce034620137e8ea45e5d3acf57df12e311024d4a16beca08cef1a8b1197ccd9f0731bde8acb42e16a9c17c1088688ac",
+          "sha256": "159af2c147545e00f43266b02ed4d1eac930d7e01173eb6bc77bd498a63fe054",
+          "sha1": "d33b72183c75f018b5aba516117bfbc0f5d80eef",
+          "md5": "8341f04c9c263daa3ffed2b2e7dc064b"
+        }
+      ]
+    }
+  ]
+}

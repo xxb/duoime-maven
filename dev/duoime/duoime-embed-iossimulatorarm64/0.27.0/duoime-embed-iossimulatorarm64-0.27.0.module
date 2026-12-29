@@ -1,0 +1,283 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../duoime-embed/0.27.0/duoime-embed-0.27.0.module",
+    "group": "dev.duoime",
+    "module": "duoime-embed",
+    "version": "0.27.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-lite",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-embed.klib",
+          "url": "duoime-embed-iossimulatorarm64-0.27.0.klib",
+          "size": 728143,
+          "sha512": "805919a56ded54f1fbeec47f1ab444ae370f303c7e047b5a4dbe8f4546076ed583d27a51d41529c1fe951d21a6f56d552fd772472449326bf332c4046ba95092",
+          "sha256": "58e804015040dee4db6006577e846c73fb65f5fce75cdaa52804b967a04a5c63",
+          "sha1": "207873054416479e1bb51b1dcef746b4df4f3820",
+          "md5": "cfb59f76bb192fd12efb270d357e5871"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "duoime-embed-iossimulatorarm64-0.27.0-sources.jar",
+          "url": "duoime-embed-iossimulatorarm64-0.27.0-sources.jar",
+          "size": 97460,
+          "sha512": "a9d0124482fc954dacaf1499d111cd6e12c1b4367ba0578cfc7d070d48de726c2891cf89e47c20b9c6022ff0b3fbe39c58daec5ba263783a84227c56e75cc1ed",
+          "sha256": "4730bec417381377d99c523110057879691684547ebbb11bc500855483c072ef",
+          "sha1": "8e43e0192ec843a633cb4aaeded7f1e6c171ecfa",
+          "md5": "04a2ed8adf46877430f092fda2cf7b1a"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-lite",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-embed-0.27.0.kotlin_resources.zip",
+          "url": "duoime-embed-iossimulatorarm64-0.27.0-kotlin_resources.kotlin_resources.zip",
+          "size": 334,
+          "sha512": "3f4438a4c7da0985435fcfa1c43f5388a4e3bafaf40386681af2623ab33cdcae44eae4d0761803aa5a5423cf9627eef0fbce0b688ce90496c991cb806eb45195",
+          "sha256": "6d5b1c19dfafe6407441fa0e0fe82568c222b3faeff20b9fd6c11780c5c8e78b",
+          "sha1": "c0b1dca0122beca9094cfb89a3945e2980ae1d8a",
+          "md5": "1afe9fb94cf446c2cff87887384210a7"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-lite",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-embed-iossimulatorarm64-0.27.0-metadata.jar",
+          "url": "duoime-embed-iossimulatorarm64-0.27.0-metadata.jar",
+          "size": 3679,
+          "sha512": "24ec1cdac26b227f8d6e426e75cb4b9361bd837eea867e68cc77c5cf4e1ab2c9aa40d5666bd0daa8928907ce0ea7269dea450a6a22e3f6bfa07ed2bea75fda12",
+          "sha256": "961c241b71407f6ec2c24c1140bc229119c0ce29b205c8cb5ebb17dd80fcea19",
+          "sha1": "9c0cbd5da0709e69151fbfa25e9151f540e5b1d3",
+          "md5": "a3d7833f0916e46cf3723d87894128e2"
+        }
+      ]
+    }
+  ]
+}

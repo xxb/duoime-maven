@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core/0.27.0/core-0.27.0.module",
+    "group": "dev.duoime",
+    "module": "core",
+    "version": "0.27.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core.klib",
+          "url": "core-iossimulatorarm64-0.27.0.klib",
+          "size": 492046,
+          "sha512": "ec62b80b6fb93326f695d8d4918ff83a1ae08f9e06fa7a072d4b7e8a7d29b61b542d08b805ce2b0795f18d2c3c134e6c316b79ccb47226d26ca2030ec826c35b",
+          "sha256": "a2374fe7e577ca52dcdec834baeeef7f0d0a6c19de8e7200ce0cd71454218a5a",
+          "sha1": "1b87cb220f7a24f7b0db01b8a94d8869c0cce912",
+          "md5": "09cba0c493bae6a4aea066bab1c6a872"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "core-iossimulatorarm64-0.27.0-sources.jar",
+          "url": "core-iossimulatorarm64-0.27.0-sources.jar",
+          "size": 82678,
+          "sha512": "3a9158d2bb8aad11b5361dcd59214b2de203a307c6beeed98ac72da421b5c8d72ced8cef6cad4063ba2bd78918a265f6ce421145c12b2f9ad94fdb551eb8948b",
+          "sha256": "6c310eba7d8c748c1e233817e352f408dcefc01f205179cb0324b6b4193bdecf",
+          "sha1": "63328963ff0c0155223be0ba9350c5582cfe9fea",
+          "md5": "4c5f3ab0fa2798ff98c54f21b063e354"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-iossimulatorarm64-0.27.0-metadata.jar",
+          "url": "core-iossimulatorarm64-0.27.0-metadata.jar",
+          "size": 2477,
+          "sha512": "1de14aa35a8a221c5019a109f2b752319d2d749300d968c9b2fc71e44c1d278c93c0376b08faa6b86dea8077a5b4bac581913a83b84368d923c2643902452f51",
+          "sha256": "ebb040041ce491b3c645bb2375c0a37ac45db34fe3ab6efd1d2a168d4b2f27a3",
+          "sha1": "2418f4ed65c23fc8ae02242010e60e3b2a6a1e18",
+          "md5": "be6fc7d60252c0228ba3f47b572cb315"
+        }
+      ]
+    }
+  ]
+}

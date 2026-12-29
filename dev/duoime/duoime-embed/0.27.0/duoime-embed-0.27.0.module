@@ -1,0 +1,306 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.duoime",
+    "module": "duoime-embed",
+    "version": "0.27.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "keyboard-ui",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "dev.duoime",
+          "module": "engine-lite",
+          "version": {
+            "requires": "0.27.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.9.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "duoime-embed-metadata-0.27.0.jar",
+          "url": "duoime-embed-0.27.0.jar",
+          "size": 55426,
+          "sha512": "6eee44f8dbc8d1580372cb0c8b7d7cea2ee8ea07162d72f8ae2559475ff1cce2eae935921eadb6cf1680b80a1dd53270670e483f1dc57b29c74b68554fd6b9d1",
+          "sha256": "0a25d22474607e382a794003f8a3b3a91dfd0916672f0a3a2b0027f691dd2fac",
+          "sha1": "ad0a9795fe77f4534eaa0de44a7596a73a5e09f8",
+          "md5": "143945a3b3a4d39ce01eb558cf7fdc44"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "duoime-embed-kotlin-0.27.0-sources.jar",
+          "url": "duoime-embed-0.27.0-sources.jar",
+          "size": 97460,
+          "sha512": "d616c787e1ec19b462466cbc0b5609db44a96de013df25ad4f07505d8441f3b0631e1187f2238ee4ba79b4321104600631e5bcc19b061cc028e94a79ade6498f",
+          "sha256": "f72ff5429c37aa9ffc461a2fc932feb53876dc31c151162f6c18a22b179633eb",
+          "sha1": "e2285a5645a5aab05adf2548f89c514b8ad3135c",
+          "md5": "488f089e54579ce5a671be1f43c9ddf2"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-android/0.27.0/duoime-embed-android-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-android",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-android/0.27.0/duoime-embed-android-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-android",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-android/0.27.0/duoime-embed-android-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-android",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-iosarm64/0.27.0/duoime-embed-iosarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-iosarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-iosarm64/0.27.0/duoime-embed-iosarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-iosarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-iosarm64/0.27.0/duoime-embed-iosarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-iosarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-iosarm64/0.27.0/duoime-embed-iosarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-iosarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-iossimulatorarm64/0.27.0/duoime-embed-iossimulatorarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-iossimulatorarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-iossimulatorarm64/0.27.0/duoime-embed-iossimulatorarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-iossimulatorarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-iossimulatorarm64/0.27.0/duoime-embed-iossimulatorarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-iossimulatorarm64",
+        "version": "0.27.0"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../duoime-embed-iossimulatorarm64/0.27.0/duoime-embed-iossimulatorarm64-0.27.0.module",
+        "group": "dev.duoime",
+        "module": "duoime-embed-iossimulatorarm64",
+        "version": "0.27.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../engine-lite/0.28.0/engine-lite-0.28.0.module",
+    "group": "dev.duoime",
+    "module": "engine-lite",
+    "version": "0.28.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.11.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.28.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-lite.klib",
+          "url": "engine-lite-iosarm64-0.28.0.klib",
+          "size": 980754,
+          "sha512": "4f0fb0276ff9c4faf33cdcb29e63e95cd70d427ead3d2d1e0816bdcd2097c26c792727df4fa0901a1a1c8977d5784ec3bbb3a47eac1acbec0490819b787f01a2",
+          "sha256": "fd5d4ae555d9ba6aeda612c7f59a8bf5d104d7b66d1ffb7e5f1ffcfd2005bf35",
+          "sha1": "a235fbea3a3a11e1911fdf31014610dd4e8b14b9",
+          "md5": "8079ab648a041830d55ce09820b7ec00"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "engine-lite-iosarm64-0.28.0-sources.jar",
+          "url": "engine-lite-iosarm64-0.28.0-sources.jar",
+          "size": 711657,
+          "sha512": "8ee72854ddd5cb8bfea2776b6db308da0d25a5d5041fe9d4d0ce4a1fc22ba5b769a23ce95046afa39d4ce012c4176e2dd094c340a85a706d36d3a12aa727324f",
+          "sha256": "cded6d548faf5fc5f28b7efc065b43036400f8bc560156c2d04d36837dd2e87f",
+          "sha1": "735990078795de754d434784a4fe09afe3165972",
+          "md5": "6877207139889a72c09c01170c460370"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "artifactType": "org.jetbrains.kotlin.klib",
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "dev.duoime",
+          "module": "core",
+          "version": {
+            "requires": "0.28.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "engine-lite-iosarm64-0.28.0-metadata.jar",
+          "url": "engine-lite-iosarm64-0.28.0-metadata.jar",
+          "size": 7832,
+          "sha512": "d9e9d25a97c09eaf3e0c478ea1d281511e75359ccaf20ff000cd9540ebdbc64fb43ac0e85f1dcf8dc7578cf0914847b4c5c8d642c54af97f31505e97bad57de8",
+          "sha256": "48a0487d126edea4e358580be159e45cd22e48f9fbf1ebefa75c36b680440703",
+          "sha1": "96fbcb75ccdf9deacb1b89bf90d3140c92e958d4",
+          "md5": "c62cefcd1a53a7db2e005c645bc1602a"
+        }
+      ]
+    }
+  ]
+}
